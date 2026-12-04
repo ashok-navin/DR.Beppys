@@ -61,6 +61,9 @@ export function getDbPool(): Pool | null {
     const cleanPassword = dbPassword ? dbPassword.trim().replace(/^["']|["']$/g, "") : undefined;
 
     const sslConfig = resolveSslConfig();
+    const isServerless = Boolean(process.env.VERCEL || process.env.AWS_LAMBDA_FUNCTION_NAME);
+    const maxPool = Math.max(1, parseInt(process.env.DB_POOL_MAX || (isServerless ? "2" : "5"), 10) || 2);
+    const idleTimeoutMillis = isServerless ? 5000 : 15000;
 
     if (cleanPassword) {
       pool = new Pool({
@@ -70,9 +73,9 @@ export function getDbPool(): Pool | null {
         user,
         password: cleanPassword,
         ssl: sslConfig,
-        max: 10,
-        idleTimeoutMillis: 30000,
-        connectionTimeoutMillis: 5000,
+        max: maxPool,
+        idleTimeoutMillis,
+        connectionTimeoutMillis: 10000,
       });
     } else if (dbUrl) {
       let normalizedUrl = dbUrl.trim();
@@ -80,9 +83,9 @@ export function getDbPool(): Pool | null {
       pool = new Pool({
         connectionString: normalizedUrl,
         ssl: sslConfig,
-        max: 10,
-        idleTimeoutMillis: 30000,
-        connectionTimeoutMillis: 5000,
+        max: maxPool,
+        idleTimeoutMillis,
+        connectionTimeoutMillis: 10000,
       });
     }
 
