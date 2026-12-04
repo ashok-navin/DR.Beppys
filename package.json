@@ -1,0 +1,60 @@
+{
+  "name": "dr-beepys",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "test": "vitest run",
+    "zip": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/package-deploy.ps1",
+    "db:migrate": "node scripts/migrate.mjs",
+    "db:status": "node scripts/migrate.mjs --status",
+    "scan:secrets": "node scripts/secret-scan.mjs",
+    "test:coverage": "vitest run --coverage",
+    "test:e2e": "playwright test",
+    "create-owner": "node scripts/create-owner.mjs"
+  },
+  "dependencies": {
+    "@vercel/blob": "^2.9.0",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.468.0",
+    "motion": "^12.43.0",
+    "next": "^15.1.0",
+    "nodemailer": "^10.1.1",
+    "openai": "^4.77.0",
+    "pg": "^8.23.1",
+    "razorpay": "^2.9.8",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "sharp": "^0.35.6",
+    "tailwind-merge": "^2.5.5",
+    "web-push": "^3.6.7"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3.3.7",
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^22.10.2",
+    "@types/nodemailer": "^8.0.2",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19.0.1",
+    "@types/react-dom": "^19.0.1",
+    "@types/web-push": "^3.6.4",
+    "@vitest/coverage-v8": "^5.1.2",
+    "autoprefixer": "^10.4.20",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^15.5.7",
+    "postcss": "^8.5.29",
+    "tailwindcss": "^3.4.16",
+    "typescript": "^5.7.2",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
+  },
+  "overrides": {
+    "postcss": "$postcss",
+    "@vercel/cli-config": {
+      "zod": "^4.6.7"
+    }
+  }
+}

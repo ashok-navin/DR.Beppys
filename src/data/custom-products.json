@@ -1,0 +1,197 @@
+[
+  {
+    "id": "db-prod-1",
+    "slug": "dual-tooth-comb",
+    "name": "Dual Tooth Comb",
+    "displayName": "NEEM WOOD COMB",
+    "weight": "Standard",
+    "price": 99,
+    "offerLabel": "60% INTRODUCTORY OFFER @ just Rs 99",
+    "offerBadge": "60% INTRODUCTORY OFFER",
+    "image": "/images/drbeepys/prod-dual-tooth-comb.jpg",
+    "images": [
+      "/images/drbeepys/prod-dual-tooth-comb.jpg",
+      "/images/drbeepys/prod-dual-tooth-comb-detail.jpg"
+    ],
+    "category": "Daily Essentials",
+    "categorySlug": "daily-essentials",
+    "collectionTags": ["daily-eco-essentials"],
+    "rating": 0,
+    "reviewCount": 0,
+    "description": "Made of Pure Neem wood. Preferred for both detangling and normal comb use.",
+    "inStock": true,
+    "stock": 50,
+    "lowStockThreshold": 5,
+    "badge": "Introductory Offer",
+    "isFeatured": true,
+    "benefits": [
+      "Made of Pure Neem wood",
+      "Preferred for both detangling and normal comb use"
+    ],
+    "variants": [
+      {
+        "size": "Standard",
+        "price": 99
+      }
+    ],
+    "status": "Published",
+    "metaTitle": "NEEM WOOD COMB (Dual Tooth Comb) | Dr Beppy's",
+    "metaDescription": "Made of Pure Neem wood; preferred for both detangling and normal comb use."
+  },
+  {
+    "id": "db-prod-2",
+    "slug": "detangle-comb",
+    "name": "Detangle Comb",
+    "displayName": "DETANGLE COMB",
+    "weight": "Standard",
+    "price": 99,
+    "offerLabel": "60% INTRODUCTORY OFFER @ just Rs 99",
+    "offerBadge": "60% INTRODUCTORY OFFER",
+    "image": "/images/drbeepys/prod-detangle-comb.jpg",
+    "images": [
+      "/images/drbeepys/prod-detangle-comb.jpg",
+      "/images/drbeepys/prod-detangle-comb-detail.jpg"
+    ],
+    "category": "Daily Essentials",
+    "categorySlug": "daily-essentials",
+    "collectionTags": ["daily-eco-essentials"],
+    "rating": 0,
+    "reviewCount": 0,
+    "description": "Made of Pure Neem wood. Preferred for detangling and curly hair.",
+    "inStock": true,
+    "stock": 50,
+    "lowStockThreshold": 5,
+    "badge": "Introductory Offer",
+    "isFeatured": true,
+    "benefits": [
+      "Made of Pure Neem wood",
+      "Preferred for detangling and curly hair"
+    ],
+    "variants": [
+      {
+        "size": "Standard",
+        "price": 99
+      }
+    ],
+    "status": "Published",
+    "metaTitle": "Detangle Comb (Pure Neem Wood) | Dr Beppy's",
+    "metaDescription": "Made of Pure Neem wood; preferred for detangling and curly hair."
+  },
+  {
+    "id": "db-prod-3",
+    "slug": "pin-tail-comb",
+    "name": "Pin Tail Comb",
+    "displayName": "PIN TAIL COMB",
+    "weight": "Standard",
+    "price": 99,
+    "offerLabel": "60% INTRODUCTORY OFFER @ just Rs 99",
+    "offerBadge": "60% INTRODUCTORY OFFER",
+    "image": "/images/drbeepys/prod-pin-tail-comb.jpg",
+    "images": [
+      "/images/drbeepys/prod-pin-tail-comb.jpg",
+      "/images/drbeepys/prod-pin-tail-comb-detail.jpg"
+    ],
+    "category": "Daily Essentials",
+    "categorySlug": "daily-essentials",
+    "collectionTags": ["daily-eco-essentials"],
+    "rating": 0,
+    "reviewCount": 0,
+    "description": "Made of Pure Neem wood. Preferred for centering the hair as well as hair styling.",
+    "inStock": true,
+    "stock": 50,
+    "lowStockThreshold": 5,
+    "badge": "Introductory Offer",
+    "isFeatured": true,
+    "benefits": [
+      "Made of Pure Neem wood",
+      "Preferred for centering the hair as well as hair styling"
+    ],
+    "variants": [
+      {
+        "size": "Standard",
+        "price": 99
+      }
+    ],
+    "status": "Published",
+    "metaTitle": "Pin Tail Comb (Pure Neem Wood) | Dr Beppy's",
+    "metaDescription": "Made of Pure Neem wood; preferred for centering the hair as well as hair styling."
+  },
+  {
+    "id": "db-prod-4",
+    "slug": "wooden-scalp-massager",
+    "name": "Wooden Scalp Massager",
+    "displayName": "WOODEN SCALP MASSAGER",
+    "weight": "Standard",
+    "price": 180,
+    "offerLabel": "50% INTRODUCTORY OFFER @ just Rs 180",
+    "offerBadge": "50% INTRODUCTORY OFFER",
+    "image": "/images/drbeepys/prod-scalp-massager.jpg",
+    "images": [
+      "/images/drbeepys/prod-scalp-massager.jpg",
+      "/images/drbeepys/prod-scalp-massager-detail.jpg"
+    ],
+    "category": "Daily Essentials",
+    "categorySlug": "daily-essentials",
+    "collectionTags": ["daily-eco-essentials"],
+    "rating": 0,
+    "reviewCount": 0,
+    "description": "Made of Pure Neem wood. Used for scalp/dandruff care through regular massage and for smooth head massage.",
+    "inStock": true,
+    "stock": 50,
+    "lowStockThreshold": 5,
+    "badge": "Introductory Offer",
+    "isFeatured": true,
+    "benefits": [
+      "Made of Pure Neem wood",
+      "Designed for smooth head massage"
+    ],
+    "variants": [
+      {
+        "size": "Standard",
+        "price": 180
+      }
+    ],
+    "status": "Published",
+    "metaTitle": "Wooden Scalp Massager (Pure Neem Wood) | Dr Beppy's",
+    "metaDescription": "Made of Pure Neem wood for regular scalp and head massage."
+  },
+  {
+    "id": "db-prod-5",
+    "slug": "bamboo-hair-comb",
+    "name": "Bamboo Hair Comb",
+    "displayName": "BAMBOO HAIR COMB",
+    "weight": "Standard",
+    "price": 380,
+    "offerLabel": "60% INTRODUCTORY OFFER @ just Rs 380",
+    "offerBadge": "60% INTRODUCTORY OFFER",
+    "image": "/images/drbeepys/prod-bamboo-comb.jpg",
+    "images": [
+      "/images/drbeepys/prod-bamboo-comb.jpg",
+      "/images/drbeepys/prod-bamboo-comb-detail.jpg"
+    ],
+    "category": "Daily Essentials",
+    "categorySlug": "daily-essentials",
+    "collectionTags": ["daily-eco-essentials"],
+    "rating": 0,
+    "reviewCount": 0,
+    "description": "Made of exquisite Bamboo. For deep combing and use with coconut oil.",
+    "inStock": true,
+    "stock": 50,
+    "lowStockThreshold": 5,
+    "badge": "Signature",
+    "isFeatured": true,
+    "benefits": [
+      "Made of exquisite Bamboo",
+      "For deep combing and use with coconut oil"
+    ],
+    "variants": [
+      {
+        "size": "Standard",
+        "price": 380
+      }
+    ],
+    "status": "Published",
+    "metaTitle": "Bamboo Hair Comb | Dr Beppy's",
+    "metaDescription": "Made of exquisite Bamboo; ideal for deep combing and use with coconut oil."
+  }
+]

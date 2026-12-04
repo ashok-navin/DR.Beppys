@@ -1,0 +1,12 @@
+{
+  "storeName": "Dr Beppy's",
+  "storeEmail": "",
+  "storePhone": "",
+  "storeAddress": "",
+  "shopTimings": "",
+  "smtpHost": "smtp.gmail.com",
+  "smtpPort": 465,
+  "smtpUser": "",
+  "smtpPass": "",
+  "senderName": "Dr Beppy's"
+}

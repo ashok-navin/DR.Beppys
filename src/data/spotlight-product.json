@@ -1,0 +1,21 @@
+{
+  "enabled": true,
+  "badge": "DAILY ECO ESSENTIALS",
+  "title": "Bamboo Hair Comb",
+  "description": "Made of exquisite Bamboo. Designed for deep combing and ideal for use with coconut oil.",
+  "image": "/images/drbeepys/prod-bamboo-comb.jpg",
+  "rating": 0,
+  "reviewCount": 0,
+  "features": [
+    { "title": "Exquisite Bamboo", "icon": "leaf" },
+    { "title": "Deep Combing", "icon": "sparkles" },
+    { "title": "Coconut Oil Friendly", "icon": "drop" }
+  ],
+  "variants": [
+    { "size": "Standard (60% Intro Offer)", "price": 380, "isPopular": true }
+  ],
+  "trustBadges": {
+    "securePackagingText": "Careful Packaging",
+    "freshDeliveryText": "Pan-India Dispatch"
+  }
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "bcat-1",
+    "slug": "eco-care",
+    "name": "Daily Eco Care",
+    "sortOrder": 1
+  },
+  {
+    "id": "bcat-2",
+    "slug": "craftsmanship",
+    "name": "Neem & Bamboo Craft",
+    "sortOrder": 2
+  },
+  {
+    "id": "bcat-3",
+    "slug": "botanical-living",
+    "name": "Botanical Living",
+    "sortOrder": 3
+  },
+  {
+    "id": "bcat-4",
+    "slug": "brand-journal",
+    "name": "Brand Journal",
+    "sortOrder": 4
+  }
+]

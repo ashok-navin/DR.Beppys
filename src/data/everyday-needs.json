@@ -1,0 +1,46 @@
+{
+  "sectionHeading": "Shop by Your Everyday Needs",
+  "sectionSubtitle": "Natural hair care, crafts, oudh, and sacred rituals tailored for daily mindful living.",
+  "items": [
+    {
+      "id": "need_1",
+      "title": "Daily Eco Essentials",
+      "subtitle": "Pure neem wood & bamboo hair care",
+      "image": "/images/drbeepys/cat-daily-essentials.jpg",
+      "iconName": "leaf",
+      "href": "/category/daily-eco-essentials"
+    },
+    {
+      "id": "need_2",
+      "title": "Oudh & Perfumes",
+      "subtitle": "Artisanal natural fragrances",
+      "image": "atelier:oudh-perfumes",
+      "iconName": "sparkles",
+      "href": "/category/oudh-perfumes"
+    },
+    {
+      "id": "need_3",
+      "title": "8 Herbs Thailam",
+      "subtitle": "Traditional herbal care",
+      "image": "atelier:8-herbs-thailam",
+      "iconName": "droplet",
+      "href": "/category/8-herbs-thailam"
+    },
+    {
+      "id": "need_4",
+      "title": "Divine & Incense",
+      "subtitle": "Sacred home rituals & aromatics",
+      "image": "atelier:home-incense-needs",
+      "iconName": "flame",
+      "href": "/category/home-incense-needs"
+    },
+    {
+      "id": "need_5",
+      "title": "Wooden & Bamboo Crafts",
+      "subtitle": "Sustainable handcrafted living",
+      "image": "/images/drbeepys/cat-bamboo-crafts.jpg",
+      "iconName": "home",
+      "href": "/category/bamboo-crafts"
+    }
+  ]
+}
